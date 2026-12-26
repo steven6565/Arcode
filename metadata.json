@@ -1,0 +1,6 @@
+{
+  "name": "Arcode",
+  "description": "Open-source AI coding IDE for Android with multi-provider streaming, OpenCode server support, multi-tab code editor, real ANSI terminal, Git diff viewer, document previews, and all 36 Arcode themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
